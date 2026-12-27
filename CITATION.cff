@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Guard the grid: hidden false data attacks on a power grid and the cheapest defence"
+type: software
+authors:
+  - family-names: "Deniz"
+    given-names: "Kürşat"
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT
+repository-code: "https://github.com/Kursat6155/guard-the-grid"
+url: "https://kursat6155.github.io/guard-the-grid/"
