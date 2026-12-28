@@ -60,7 +60,7 @@ This is a teaching model: a linear grid, an attacker who knows everything, and l
 - [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
 - [power-systems-notebooks](https://github.com/Kursat6155/power-systems-notebooks): load flow, short circuit and reliability from first principles
-- [Eigenarium](https://eigenarium.com/en/): my free site with 48 live science simulations
+- [Hypothesis testing](https://eigenarium.com/en/sim/hypothesis-testing/) on [Eigenarium](https://eigenarium.com/en/), my free site with 48 live science simulations: how a test trades false alarms against missed events
 - [fewer-lines-more-power](https://github.com/Kursat6155/fewer-lines-more-power): switch off power lines and deliver more, with a proven maximum
 
 ## Contribute
