@@ -1,6 +1,6 @@
-# Guard the grid
+# Guard the Grid: A Browser Game About False Meter Readings
 
-Someone sends false meter readings to a power grid's control room. The lies fit together, so **the alarm stays quiet**. Which meters must you protect, and how cheaply can it be done?
+A browser game and checked JavaScript model that finds the cheapest set of meters to protect against hidden false readings in a power grid.
 
 ### [▶ Play in your browser](https://kursat6155.github.io/guard-the-grid/) (five grids, and a new one every day)
 
@@ -9,6 +9,8 @@ Someone sends false meter readings to a power grid's control room. The lies fit 
 [![CI](https://github.com/Kursat6155/guard-the-grid/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/guard-the-grid/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-blue.svg)
+
+Someone sends false meter readings to a power grid's control room. The lies fit together, so **the alarm stays quiet**. Which meters must you protect, and how cheaply can it be done?
 
 ## Three surprises
 
@@ -60,8 +62,14 @@ This is a teaching model: a linear grid, an attacker who knows everything, and l
 - [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
 - [power-systems-notebooks](https://github.com/Kursat6155/power-systems-notebooks): load flow, short circuit and reliability from first principles
-- [Hypothesis testing](https://eigenarium.com/en/sim/hypothesis-testing/) on [Eigenarium](https://eigenarium.com/en/), my free site with 48 live science simulations: how a test trades false alarms against missed events
 - [fewer-lines-more-power](https://github.com/Kursat6155/fewer-lines-more-power): switch off power lines and deliver more, with a proven maximum
+
+## Related simulations
+
+- [Hypothesis Testing](https://eigenarium.com/en/sim/hypothesis-testing/): when an alarm should ring and how often it is wrong.
+- [Linear Transformations](https://eigenarium.com/en/sim/linear-transformations/): matrices as maps, the reason some false readings stay invisible.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Contribute
 
